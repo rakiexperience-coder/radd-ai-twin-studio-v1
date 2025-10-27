@@ -1,0 +1,5 @@
+{
+  "name": "RADD AI Twin Studio v1.0",
+  "description": "An application for users to upload a reference photo and generate ultra-realistic AI twin portraits using Gemini. Users can provide a creative prompt and adjust generation settings.",
+  "requestFramePermissions": []
+}
